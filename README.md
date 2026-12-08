@@ -2,7 +2,9 @@
 
 PhishLens is an offline screening aid for suspicious email or message text. It checks common pressure and credential/payment phrases, inspects link host names and protocols, and flags raw IP addresses, shorteners, encoded internationalized labels, URL user information, unusual ports, and deep subdomains. In HTML mode it also compares a visible link label with the link destination.
 
-The website is static: its inspection code runs in your browser. It does not submit message text to a server, open links, make DNS lookups, or query reputation services. A warning is not proof of fraud, and a clean report does not prove a message is safe. Avoid pasting passwords, verification codes, or other private data into any online tool.
+The website is static: its inspection code runs in your browser. It does not submit message text to a server, open links, make DNS lookups, or query reputation services. It does not use Gmail, cookies, or analytics. A warning is not proof of fraud, and a clean report does not prove a message is safe. Avoid pasting passwords, verification codes, or other private data into any online tool.
+
+The current scanner checks message wording, URLs, and HTML link-label mismatches. It does not authenticate senders or inspect SPF, DKIM, or DMARC. Gmail scanning is a roadmap item only; see [Privacy & Cookies](privacy.html).
 
 ## Try the website locally
 
