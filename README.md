@@ -18,7 +18,7 @@ You can also open `index.html` directly in a modern browser; the client-side ins
 
 ## Public website
 
-This project can be hosted as a static GitHub Pages site. Enable Pages for the repository using the `main` branch and `/ (root)` as the publishing source. Once GitHub finishes deploying, the shareable page is `https://<your-github-name>.github.io/phish-lens/`.
+The public site is hosted through GitHub Pages at [https://safraaztsayed-art.github.io/phish-lens/](https://safraaztsayed-art.github.io/phish-lens/). The inspection code runs in the visitor's browser.
 
 ## Command-line version
 
