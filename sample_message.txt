@@ -1,0 +1,8 @@
+Subject: Urgent action: verify your account
+From: Example Support <support@example.invalid>
+
+We noticed unusual activity. Verify your account within 24 hours or your account will be suspended.
+Use this link: http://account-security.example.invalid/verify
+Then confirm your password to restore access.
+
+This is a fictional training sample. The .invalid domain is reserved and is not a real login site.
