@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#07131b">
+  <title>Privacy &amp; cookies — PhishLens</title>
+  <style>
+    :root{color-scheme:dark;--bg:#07131b;--panel:#0d1d27;--line:#203b46;--text:#eaf4f4;--muted:#a8bbbf;--teal:#65e0c2;--amber:#f2bd69}
+    *{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 80% -15%,#174451 0,transparent 43%),var(--bg);color:var(--text);font:15px/1.65 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}.wrap{max-width:850px;margin:auto;padding:28px 22px 50px}.brand{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);padding-bottom:18px}.brand strong{font-size:18px}.brand a{color:var(--teal);text-decoration:none}.hero{padding:38px 0 20px}.eyebrow{color:var(--teal);font-size:11px;letter-spacing:.15em;text-transform:uppercase;font-weight:700}.hero h1{font-size:clamp(30px,5vw,42px);line-height:1.1;margin:9px 0 11px}.hero p{color:var(--muted);margin:0}.panel{background:rgba(13,29,39,.94);border:1px solid var(--line);border-radius:14px;padding:20px;margin:12px 0}.panel h2{font-size:16px;margin:0 0 8px}.panel p,.panel li{font-size:13px;color:var(--muted)}.panel p:last-child{margin-bottom:0}.badge{display:inline-block;color:var(--amber);border:1px solid #5b482d;background:#332817;border-radius:999px;padding:2px 9px;font-size:10px;letter-spacing:.06em;text-transform:uppercase;margin-bottom:9px}a{color:#9fc9c4}.back{display:inline-block;margin-top:16px}
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header class="brand"><strong>PhishLens</strong><a href="./">← Back to the scanner</a></header>
+    <section class="hero"><div class="eyebrow">Plain-language notice · Updated December 8, 2026</div><h1>Privacy &amp; cookies</h1><p>What the current PhishLens demo does with message text, and what a future Gmail connection would require.</p></section>
+    <section class="panel"><h2>What happens to a message you inspect</h2><p>The scanner runs in your browser. It checks the text and links you provide, then renders a report in the same tab. It does not send message content to an analysis server, store it in browser storage, or save it after you close or reload the page. PhishLens does not open links or check them against a live reputation service.</p><p>The public site is delivered by GitHub Pages. The app makes no network requests containing your message, but GitHub may process ordinary site-visit information under its own policies. See <a href="https://docs.github.com/en/site-policy/privacy-policies/github-privacy-statement" rel="noreferrer">GitHub’s privacy statement</a>.</p></section>
+    <section class="panel"><h2>Cookies and analytics</h2><p>PhishLens itself does not set or read cookies, use analytics, advertising trackers, or local storage. This project does not need a cookie banner for its current features. Any cookies used by the hosting provider or your browser are separate from the app.</p></section>
+    <section class="panel"><span class="badge">Not available yet</span><h2>Gmail scanning</h2><p>This version has no Gmail sign-in, OAuth connection, mailbox access, or background scanning. It only analyzes text or HTML that a person pastes or opens locally.</p><p>A future Gmail feature would need a separate opt-in, read-only Google authorization, a clear list of what it reads, controls to disconnect and delete results, and an updated privacy policy before launch. Users should be able to choose selected messages or a one-time inbox scan. Any ongoing background monitoring would require its own explicit opt-in. A useful spoofing check would also need sender and authentication details such as From/Reply-To and SPF, DKIM, or DMARC results; the current scanner does not verify those.</p><p>Google classifies Gmail read-only access as a restricted OAuth scope. Public applications using it may need Google verification, and apps that transmit or store restricted data on a server may also need a security assessment. See <a href="https://developers.google.com/workspace/gmail/api/auth/scopes" rel="noreferrer">Gmail API scopes</a> and <a href="https://developers.google.com/identity/protocols/oauth2/production-readiness/restricted-scope-verification" rel="noreferrer">Google’s restricted-scope requirements</a>.</p></section>
+    <section class="panel"><h2>Limits of the scanner</h2><p>PhishLens is a learning and triage aid, not a verdict. It uses a fixed set of text and URL clues. It does not authenticate the sender, determine whether an email is genuine, or prove a message is safe.</p></section>
+    <a class="back" href="./">Return to PhishLens</a>
+  </main>
+</body>
+</html>
