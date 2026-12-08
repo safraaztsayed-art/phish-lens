@@ -20,6 +20,9 @@ class Handler(BaseHTTPRequestHandler):
         if route == "/LICENSE":
             page = (ROOT / "LICENSE").read_bytes()
             content_type = "text/plain; charset=utf-8"
+        elif route == "/privacy.html":
+            page = (ROOT / "privacy.html").read_bytes()
+            content_type = "text/html; charset=utf-8"
         elif route in {"/", "/index.html"}:
             page = (ROOT / "index.html").read_bytes()
             content_type = "text/html; charset=utf-8"
